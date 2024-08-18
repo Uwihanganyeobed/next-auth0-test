@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "@auth0/nextjs-auth0": "^3.5.0",
@@ -13,9 +13,11 @@
     "@emotion/react": "^11.9.0",
     "@emotion/styled": "^11.9.0",
     "axios": "^1.7.4",
+    "dotenv": "^8.2.0",
     "framer-motion": "^6.3.0",
     "jsonwebtoken": "^9.0.2",
     "next": "latest",
+    "node-fetch": "^3.3.2",
     "react": "^18.2.0",
     "react-countup": "^6.5.3",
     "react-dom": "^18.2.0"
